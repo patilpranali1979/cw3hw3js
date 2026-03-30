@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    name : <input type="text" name="name" id="name" placeholder="Enter your name " ><br>
+    email : <input type="text" name="email" id="email" placeholder="Enter the  email"><br>
+    password : <input type="text" name="password" id="password" placeholder="enter ypur password"><br>
+    query : <input type="text" name="text" id="query" placeholder="enter query"><br>
+    <button type="submit" id="b1">submit</button><br>
+
+    <script>
+       const b1 =document.getElementById("b1")
+       b1.addEventListener("click",()=>{
+        const name=document.getElementById("name").value
+        const nameReg = /^[A-Za-z]+$/
+
+        const email = document.getElementById("email").value
+        const emailReg = /[^\s@]+@[^\s@]+\.[^\s@]/
+
+        const query  = document.getElementById("query").value
+        
+
+
+        if (!nameReg.test(name)) {
+            alert("plz enter valid name")
+        }
+        else{
+            alert("valid name ")
+        }
+        if (!emailReg.test(email)) {
+            alert("invalid email")
+        } else {
+            alert("valid email")
+        }
+        if (query.length <=10) {
+            alert("invalid query")
+        } else {
+            alert("valid query")
+        }
+       }) 
+
+       
+
+    </script>
+</body>
+</html>

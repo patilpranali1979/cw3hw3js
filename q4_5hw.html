@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Product Name : <input type="text" id="name" placeholder="Enter product name"><br>
+    price : <input type="number" id="price" placeholder="valid price"><br>
+    quantity : <input type="number" id="quantity" placeholder="enter quantity"><br>
+    customer Name : <input type="text" id="customername" placeholder="enter Cunstomer name"><br>
+    address : <input type="text" id="addredd" placeholder="Enter address"><br>
+    <button type="submit" id="b1">submit</button>
+    <script>
+        const b1 =document.getElementById("b1")
+        b1.addEventListener("click",()=>{
+           const name = document.getElementById("name").value
+           const nameReg=/^[A-Za-z]+$/
+
+           const price =document.getElementById("price").value
+           const priceReg =/^[1-9]+$/
+
+           const quantity =document.getElementById("quantity").value
+           const quantityReg=/^[1-9]/
+
+           const customername =document.getElementById("costomername").value
+           const costomernameReg =/^[A-Za-z]+$/
+
+           const addredd =document.getElementById("address").value
+           
+
+           if (!nameReg.test(name)) {
+            alert("invalid product name")
+           }
+           if (!priceReg.test(price)) {
+            alert("invalid price")
+           }
+           if (!quantity.test(quantity)) {
+            alert("invalid quantity")
+           }
+           if (!costomernameReg.test(customername)) {
+            alert("invali customer name")
+           }
+           if (addredd.length<=20) {
+            alert("invalid adddress")
+           }
+        })
+    </script>
+</body>
+</html>
